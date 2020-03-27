@@ -13,6 +13,7 @@ FUNCS=(
     ep_add_projc
     # ep_sub_basic
     ep_sub_projc
+    ep_dbl_projc
 )
 
 
