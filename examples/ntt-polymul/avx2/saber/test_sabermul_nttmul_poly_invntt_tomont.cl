@@ -1,3 +1,17 @@
+(* frege:  -v -isafety -isafety_timeout 14400 -jobs 24 -slicing -no_carry_constraint test_sabermul_nttmul_poly_invntt_tomont.cl
+Parsing Cryptoline file:                [OK]            0.858662 seconds
+Checking well-formedness:               [OK]            0.189561 seconds
+Transforming to SSA form:               [OK]            0.198617 seconds
+Rewriting assignments:                  [OK]            0.133197 seconds
+Verifying program safety:               [OK]            367.882025 seconds
+Verifying range assertions:             [OK]            151.897245 seconds
+Verifying range specification:          [OK]            517.197970 seconds
+Rewriting value-preserved casting:      [OK]            0.000203 seconds
+Verifying algebraic assertions:         [OK]            0.009451 seconds
+Verifying algebraic specification:      [OK]            3108.806157 seconds
+Verification result:                    [OK]            4147.272842 seconds
+*)
+
 (*
 on frege
 Arguments: -v -jobs 20 -isafety -no_carry_constraint -slicing test_sabermul_nttmul_poly_invntt_tomont.cl
