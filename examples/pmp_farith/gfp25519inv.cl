@@ -5,8 +5,8 @@ proc main (uint64 L0x7fffffffdfe8, uint64 L0x7fffffffe030, uint64 L0x7fffffffe05
   true
 }
 
-ghost X@uint256 : and [
-     eq X (limbs 64 [L0x7fffffffe050, L0x7fffffffe058, L0x7fffffffe060, L0x7fffffffe068])
+ghost X1@uint256 : and [
+     eq X1 (limbs 64 [L0x7fffffffe050, L0x7fffffffe058, L0x7fffffffe060, L0x7fffffffe068])
      ] && true;
 
 # /* 1 */  gfp25519sqr(&z2,e);
@@ -2843,7 +2843,7 @@ mov L0x7fffffffdf78 r11;
 (* #retq                                           #! PC = 0x401ad5 *)
 #retq                                           #! 0x401ad5 = 0x401ad5;
 
-        /* 2^10 - 1      */ gfp25519nsqr(&t,&z2_10_0, 10);
+#        /* 2^10 - 1      */ gfp25519nsqr(&t,&z2_10_0, 10);
 
 
 
@@ -47316,7 +47316,7 @@ mov rdi rbp;
 (* mov    %rsp,%r11                                #! PC = 0x401cc0 *)
 mov r11 rsp;
 (* sub    $0x10,%rsp                               #! PC = 0x401cc3 *)
-subs dontcare rsp rsp 0x10@uint64;
+subb dontcare rsp rsp 0x10@uint64;
 (* mov    %r11,(%rsp)                              #! EA = L0x7fffffffe028; PC = 0x401cc7 *)
 mov L0x7fffffffe028 r11;
 (* mov    %r12,0x8(%rsp)                           #! EA = L0x7fffffffe030; PC = 0x401ccb *)
@@ -47338,7 +47338,7 @@ mov rdx r10;
 (* mov    %r11,%rsi                                #! PC = 0x401ce8 *)
 mov rsi r11;
 (* sub    0x405050,%r8                             #! PC = 0x401ceb *)
-subs carry  r8 r8 0xffffffffffffffed@uint64;
+subb carry  r8 r8 0xffffffffffffffed@uint64;
 (* sbb    0x405058,%r9                             #! PC = 0x401cf3 *)
 sbbs carry r9 r9 0xffffffffffffffff@uint64 carry;
 (* sbb    0x405058,%r10                            #! PC = 0x401cfb *)
