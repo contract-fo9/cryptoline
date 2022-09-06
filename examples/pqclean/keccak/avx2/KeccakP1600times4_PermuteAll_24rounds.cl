@@ -1490,6 +1490,9 @@ xor ymm0_2@uint64 ymm1_2 ymm0_2; xor ymm0_3@uint64 ymm1_3 ymm0_3;
 (* vmovdqa %ymm0,0x1b68(%rsp)                      #! EA = L0x7ffffffbddc0; PC = 0x555555578711 *)
 mov L0x7ffffffbddc0 ymm0_0; mov L0x7ffffffbddc8 ymm0_1;
 mov L0x7ffffffbddd0 ymm0_2; mov L0x7ffffffbddd8 ymm0_3;
+
+(* NOTE: round 1 starts *)
+
 (* vmovdqa 0x1b08(%rsp),%ymm0                      #! EA = L0x7ffffffbdd60; Value = 0xb1fe83d56f5841d0; PC = 0x55555557871a *)
 mov ymm0_0 L0x7ffffffbdd60; mov ymm0_1 L0x7ffffffbdd68;
 mov ymm0_2 L0x7ffffffbdd70; mov ymm0_3 L0x7ffffffbdd78;
@@ -5342,6 +5345,9 @@ xor ymm0_2@uint64 ymm1_2 ymm0_2; xor ymm0_3@uint64 ymm1_3 ymm0_3;
 (* vmovdqa %ymm0,0x1b68(%rsp)                      #! EA = L0x7ffffffbddc0; PC = 0x55555557b0c0 *)
 mov L0x7ffffffbddc0 ymm0_0; mov L0x7ffffffbddc8 ymm0_1;
 mov L0x7ffffffbddd0 ymm0_2; mov L0x7ffffffbddd8 ymm0_3;
+
+(* NOTE: round 2 starts *)
+
 (* vmovdqa 0x1b08(%rsp),%ymm0                      #! EA = L0x7ffffffbdd60; Value = 0xe160da6eeb94ad24; PC = 0x55555557b0c9 *)
 mov ymm0_0 L0x7ffffffbdd60; mov ymm0_1 L0x7ffffffbdd68;
 mov ymm0_2 L0x7ffffffbdd70; mov ymm0_3 L0x7ffffffbdd78;
@@ -17495,7 +17501,7 @@ mov rax 0x808b@uint64;
 mov L0x7ffffffbd8f0 rax;
 (* vpbroadcastq 0x1698(%rsp),%ymm0                 #! EA = L0x7ffffffbd8f0; Value = 0x000000000000808b; PC = 0x5555555834b7 *)
 mov ymm0_0 L0x7ffffffbd8f0; mov ymm0_1 L0x7ffffffbd8f0;
-mov ymm0_2 L0x7ffffffbd9f0; mov ymm0_3 L0x7ffffffbd9f0;
+mov ymm0_2 L0x7ffffffbd8f0; mov ymm0_3 L0x7ffffffbd8f0;
 (* vmovdqa %ymm0,%ymm1                             #! PC = 0x5555555834c1 *)
 mov ymm1_0 ymm0_0; mov ymm1_1 ymm0_1;
 mov ymm1_2 ymm0_2; mov ymm1_3 ymm0_3;
@@ -59867,7 +59873,7 @@ mov rax 0x8000000000008003@uint64;
 mov L0x7ffffffbd7e8 rax;
 (* vpbroadcastq 0x1590(%rsp),%ymm0                 #! EA = L0x7ffffffbd7e8; Value = 0x8000000000008003; PC = 0x55555559ff55 *)
 mov ymm0_0 L0x7ffffffbd7e8; mov ymm0_1 L0x7ffffffbd7e8;
-mov ymm0_2 L0x7ffffffbd7e8; mov ymm0_3 L0x7ffffffbd8e8;
+mov ymm0_2 L0x7ffffffbd7e8; mov ymm0_3 L0x7ffffffbd7e8;
 (* vmovdqa %ymm0,%ymm1                             #! PC = 0x55555559ff5f *)
 mov ymm1_0 ymm0_0; mov ymm1_1 ymm0_1;
 mov ymm1_2 ymm0_2; mov ymm1_3 ymm0_3;
@@ -90086,6 +90092,9 @@ xor ymm0_2@uint64 ymm1_2 ymm0_2; xor ymm0_3@uint64 ymm1_3 ymm0_3;
 (* vmovdqa %ymm0,0x1b68(%rsp)                      #! EA = L0x7ffffffbddc0; PC = 0x5555555b4606 *)
 mov L0x7ffffffbddc0 ymm0_0; mov L0x7ffffffbddc8 ymm0_1;
 mov L0x7ffffffbddd0 ymm0_2; mov L0x7ffffffbddd8 ymm0_3;
+
+(* NOTE: round 24 starts *)
+
 (* vmovdqa 0x1b08(%rsp),%ymm0                      #! EA = L0x7ffffffbdd60; Value = 0x38ab4b195fb632c0; PC = 0x5555555b460f *)
 mov ymm0_0 L0x7ffffffbdd60; mov ymm0_1 L0x7ffffffbdd68;
 mov ymm0_2 L0x7ffffffbdd70; mov ymm0_3 L0x7ffffffbdd78;
