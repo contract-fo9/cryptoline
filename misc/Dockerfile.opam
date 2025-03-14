@@ -38,5 +38,5 @@ RUN git clone https://github.com/fmlab-iis/cryptoline.git cryptoline && \
     cp abc abc.rc /home/ubuntu/.local/bin && \
     popd && rm -rf abc && \
     chown -R ubuntu.ubuntu cryptoline .opam .local .bash* .profile
-    
 
+USER ubuntu
